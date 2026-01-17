@@ -6,7 +6,7 @@ import 'package:mqtt_client/mqtt_server_client.dart'; // KHUSUS MOBILE (TCP)
 
 class MqttService with ChangeNotifier {
   // Gunakan Hostname saja (Tanpa wss://)
-  final String _broker = '04d5d25a625b45359541289c12a2bdde.s1.eu.hivemq.cloud';
+  final String _broker = '';
   
   // Port 8883 adalah standar SSL untuk Mobile (Non-WebSocket)
   final int _port = 8883; 
