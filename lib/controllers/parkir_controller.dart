@@ -15,7 +15,7 @@ class ParkirController extends GetxController {
   
   // IP DAN API KEY TETAP SESUAI ASLINYA
   final String baseUrl = "http://192.168.20.18:3000/api";
-  final String apiKey = "ee50ee122445ebfcdc41ac646d3ea3c4";
+  final String apiKey = "";
 
   @override
   void onInit() {
